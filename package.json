@@ -6,7 +6,7 @@
   "private": true,
   "repository": {
     "type": "git",
-    "url": "https://github.com/plurel-company/split-shop.git"
+    "url": "https://github.com/plurel/split-shop.git"
   },
   "scripts": {
     "dev": "next dev",

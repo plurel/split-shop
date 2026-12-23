@@ -1,5 +1,5 @@
 {
-  "repository": "https://github.com/plurel-company/plurelpay-sdk",
+  "repository": "https://github.com/plurel/plurelpay-sdk",
   "commit": "44cd324bf73a64d4c3d4be1c5acd25dfebf2eae4",
   "packages": {
     "@plurel/sdk": {
