@@ -9,7 +9,7 @@ const root = resolve(import.meta.dirname, "..");
 const provenance = JSON.parse(await readFile(join(root, "vendor/sdk/provenance.json"), "utf8"));
 const manifest = JSON.parse(await readFile(join(root, "package.json"), "utf8"));
 const require = createRequire(join(root, "package.json"));
-assert.equal(provenance.repository, "https://github.com/plurel-company/plurelpay-sdk");
+assert.equal(provenance.repository, "https://github.com/plurel/plurelpay-sdk");
 assert.match(provenance.commit, /^[a-f0-9]{40}$/);
 
 async function installedPackage(packageName, resolver) {

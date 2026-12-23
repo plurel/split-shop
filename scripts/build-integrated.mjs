@@ -44,5 +44,5 @@ await hashDirectory(dist);
 const commit = execFileSync("git", ["rev-parse", "HEAD"], { cwd: root, encoding: "utf8" }).trim();
 const dirty = Boolean(execFileSync("git", ["status", "--porcelain"], { cwd: root, encoding: "utf8" }).trim());
 const sdk = JSON.parse(await readFile(join(root, "vendor/sdk/provenance.json"), "utf8"));
-await writeFile(join(dist, "provenance.json"), JSON.stringify({ repository: "plurel-company/split-shop", commit, dirty, sdk, digests }, null, 2) + "\n");
+await writeFile(join(dist, "provenance.json"), JSON.stringify({ repository: "plurel/split-shop", commit, dirty, sdk, digests }, null, 2) + "\n");
 console.log("Integrated demo assets and API handler are ready in dist/. No Worker was deployed.");
